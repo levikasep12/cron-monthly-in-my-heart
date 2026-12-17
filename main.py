@@ -20,7 +20,10 @@ from pathlib import Path
 # The entry: the confession, the exact damage (43,200 minutes in a
 # 30-day month), and the subscription punchline, in one breath.
 # Revised to land on "unsubscribe" -- the word every victim of the
-# spam is already reaching for.
+# spam is already reaching for. The arithmetic is the joke's spine:
+# a 30-day month holds exactly 43,200 minutes, so the damage report
+# is precise, and the closing twist says even the escape hatch runs
+# on the same broken schedule that caused the flood.
 LINE = (
     "* * * * * meant 'monthly' in my heart. Anyway, that's 43,200 "
     "emails; the unsubscribe link is also on a cron job."
